@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Hana Aulia Arif — Web & Mobile Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Caveat:wght@600;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,800;1,9..144,400&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <div class="bar">
+        <div class="pill"><b>Hana Aulia Arif</b><span style="color:var(--mute)">Portfolio 2026</span></div>
+        <div class="pill nav">
+            <a href="#tentang">About</a>
+            <a href="#layanan">Services</a>
+            <a href="#sertifikat">Certificates</a>
+            <a href="#projek">Projects</a>
+            <a href="#kontak">Contact</a>
+        </div>
+        <a class="share" href="#kontak">Get in Touch</a>
+    </div>
+
+    <!-- Hero Section with Card from portfolio.html + Pen Animation -->
+    <header class="hero" id="top">
+        <div class="wrap hero-inner">
+            <div class="sel">
+                <i></i><i></i><i></i><i></i>
+                <span class="hi">hi, i'm</span>
+                <h1>Hana<em>Aulia Arif</em></h1>
+                <!-- Replace <div>HA</div> with <img src="your-photo.jpg" alt="Hana Aulia Arif"> -->
+                <div class="avatar">
+                    <img src="hana.jpg" alt="Hana Aulia Arif">
+                </div>
+                <span class="dim">Web &amp; Mobile Developer · Programmer</span>
+            </div>
+
+            <p class="intro">Software Engineering student at Politeknik IDN who loves turning ideas into clean, fast,
+                and
+                intuitive websites and applications.</p>
+
+            <div class="hero-cta">
+                <a class="btn p" href="#projek">View Projects</a>
+                <a class="btn s" href="#kontak">Start a Project</a>
+            </div>
+
+            <!-- Draggable Sticky Notes -->
+            <div class="note n1" data-d>Web &amp; Mobile<br>Developer ✨</div>
+            <div class="note n2" data-d>Open for web &amp; app work!<small>Spots available this month.</small></div>
+            <div class="note n3" data-d>Drag this note ✋</div>
+        </div>
+
+        <!-- Interactive Sketch Canvas -->
+        <canvas id="ink"></canvas>
+        <div class="hint">✎ doodle freely anywhere on this screen with your pen!</div>
+    </header>
+
+    <main class="wrap">
+
+        <!-- About Me -->
+        <section id="tentang" class="rv">
+            <div class="about" style="margin-top: 50px;">
+                <div class="laptop">
+                    <div class="eyes" id="eyes"><b></b><b></b></div>
+                    <div class="screen">
+                        <span>const</span> hana = {<br>
+                        &nbsp;&nbsp;university: "Politeknik IDN",<br>
+                        &nbsp;&nbsp;focus: ["Frontend", "Laravel", "Flutter"],<br>
+                        &nbsp;&nbsp;role: "IT Mentor &amp; Developer",<br>
+                        &nbsp;&nbsp;status: "Open for Projects"<br>
+                        };<br><br>
+                        <span>while</span>(learning) { code(); }<span class="caret"></span>
+                    </div>
+                </div>
+                <div>
+                    <span class="sec-tag">About Me</span>
+                    <h2>Hana <em>here</em></h2>
+                    <p>Hi! I'm Hana Aulia Arif, an Applied Bachelor student in Software Engineering (TRPL) and an IT
+                        Mentor at Politeknik IDN. I focus on building web interfaces and mobile applications that are
+                        clean, modern, and easy to use.</p>
+                    <p class="q">"There is no bad code—only code that hasn't found its best version yet."</p>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Services -->
+        <section id="layanan" class="rv">
+            <div class="sec-head">
+                <span class="sec-tag">Freelance &amp; Collaboration</span>
+                <h2>Services <em>I offer</em></h2>
+            </div>
+            <div class="svc">
+                <div class="card">
+                    <h3>Websites</h3>
+                    <p>Company profiles, landing pages, online stores, and portfolios—responsive across all screen
+                        sizes.</p>
+                </div>
+                <div class="card">
+                    <h3>Mobile &amp; Web Apps</h3>
+                    <p>Cross-platform mobile apps with Flutter or interactive web apps tailored to your goals.</p>
+                </div>
+                <div class="card">
+                    <h3>Web &amp; Hosting</h3>
+                    <p>I provide reliable and secure web hosting to keep your site online and running 24/7 without
+                        interruption.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CERTIFICATES SECTION -->
+        <section id="sertifikat" class="rv">
+            <div class="sec-head">
+                <span class="sec-tag">Credentials &amp; Training</span>
+                <h2>Certificates <em>&amp; achievements</em></h2>
+            </div>
+            <div class="cert-grid" id="certGrid">
+                <!-- 1. Web Development Certificate -->
+                <div class="cert">
+                    <div>
+                        <div class="cert-preview">
+                            <img src="https://hanaarf.vercel.app/assets/sertif-web.jpg"
+                                alt="Web Development Certificate" loading="lazy">
+                        </div>
+                        <h3 style="margin-top:14px">Web Development</h3>
+                        <p>Certification &amp; Practical Assessment</p>
+                    </div>
+                    <a class="cert-link" href="https://hanaarf.vercel.app/assets/sertif-web.jpg" target="_blank"
+                        rel="noopener">View Certificate</a>
+                </div>
+
+                <!-- 2. Database Certificate -->
+                <div class="cert">
+                    <div>
+                        <div class="cert-preview">
+                            <img src="https://hanaarf.vercel.app/assets/sertif-database.jpg" alt="Database Certificate"
+                                loading="lazy">
+                        </div>
+                        <h3 style="margin-top:14px">Database &amp; Data Management</h3>
+                        <p>Certification &amp; Practical Assessment</p>
+                    </div>
+                    <a class="cert-link" href="https://hanaarf.vercel.app/assets/sertif-database.jpg" target="_blank"
+                        rel="noopener">View Certificate</a>
+                </div>
+
+                <!-- 3. freeCodeCamp Legacy JavaScript Algorithms and Data Structures V8 -->
+                <div class="cert">
+                    <div>
+                        <div class="cert-preview">
+                            <img src="https://lh3.googleusercontent.com/d/1cDqNnSBRMKnEsS4NNhqhKGs9ubsU-0aF"
+                                alt="Legacy JavaScript Algorithms and Data Structures V8" loading="lazy">
+                        </div>
+                        <h3 style="margin-top:14px">JavaScript Algorithms</h3>
+                        <p>freeCodeCamp · 300 Hours Developer Certification</p>
+                    </div>
+                    <a class="cert-link"
+                        href="https://freecodecamp.org/certification/hanaarf/javascript-algorithms-and-data-structures-v8"
+                        target="_blank" rel="noopener">Verify Credential</a>
+                </div>
+
+                <!-- 4. ID-Networkers Course OOP -->
+                <div class="cert cert-extra">
+                    <div>
+                        <div class="cert-preview">
+                            <img src="https://lh3.googleusercontent.com/d/1b1ZFafBa8RwW11-c2I7Q2sdVQHiuS3-_"
+                                alt="Course OOP Certificate" loading="lazy">
+                        </div>
+                        <h3 style="margin-top:14px">Object-Oriented Programming (OOP)</h3>
+                        <p>ID-Networkers (IDN.ID) · Certificate of Completion</p>
+                    </div>
+                    <a class="cert-link" href="https://drive.google.com/file/d/1b1ZFafBa8RwW11-c2I7Q2sdVQHiuS3-_/view"
+                        target="_blank" rel="noopener">View Certificate</a>
+                </div>
+
+                <!-- 5. ID-Networkers Pemrograman Dart Dasar -->
+                <div class="cert cert-extra">
+                    <div>
+                        <div class="cert-preview">
+                            <img src="https://lh3.googleusercontent.com/d/1DFWqXts5s37cLYY9asshDjhjyANK0tx7"
+                                alt="Pemrograman Dart Dasar Certificate" loading="lazy">
+                        </div>
+                        <h3 style="margin-top:14px">Basic Dart Programming</h3>
+                        <p>ID-Networkers (IDN.ID) · Certificate of Completion</p>
+                    </div>
+                    <a class="cert-link" href="https://drive.google.com/file/d/1DFWqXts5s37cLYY9asshDjhjyANK0tx7/view"
+                        target="_blank" rel="noopener">View Certificate</a>
+                </div>
+
+                <!-- 6. Training SMS IT -->
+                <div class="cert cert-extra">
+                    <div>
+                        <div class="cert-preview">
+                            <img src="https://lh3.googleusercontent.com/d/13AXHJsrTujPHJfjDs5Hfrq9KSYJTnyfG"
+                                alt="SMS IT Training Certificate" loading="lazy">
+                        </div>
+                        <h3 style="margin-top:14px">SMS-IT: School Managing Curriculum</h3>
+                        <p>IDN Foundation · Intensive IT &amp; Robotics Training</p>
+                    </div>
+                    <a class="cert-link" href="https://drive.google.com/file/d/13AXHJsrTujPHJfjDs5Hfrq9KSYJTnyfG/view"
+                        target="_blank" rel="noopener">View Certificate</a>
+                </div>
+            </div>
+
+            <div class="cert-more-wrap">
+                <a href="#sertifikat" class="cert-toggle-text" id="toggleCerts" role="button" aria-expanded="false">See
+                    More (3)</a>
+            </div>
+        </section>
+
+        <!-- Skills & Tools -->
+        <section class="rv cols">
+            <div>
+                <span class="sec-tag">Expertise</span>
+                <h2>Skills</h2>
+                <div class="chips" style="margin-top:20px">
+                    <span class="chip" style="background:var(--pink)">Frontend Development</span>
+                    <span class="chip" style="background:var(--green)">Backend &amp; REST APIs</span>
+                    <span class="chip" style="background:var(--orange)">UI/UX Implementation</span>
+                    <span class="chip" style="background:var(--blue)">Database Design</span>
+                    <span class="chip" style="background:#7a4cff">Mobile Apps (Flutter)</span>
+                    <span class="chip" style="background:#d6a800">Problem Solving</span>
+                </div>
+            </div>
+            <div>
+                <span class="sec-tag">Tech Stack</span>
+                <h2>Tools <em>I use</em></h2>
+                <div class="keys" id="keys" style="margin-top:20px">
+                    <div class="key" style="background:#e44d26">HTML</div>
+                    <div class="key" style="background:#1572b6">CSS</div>
+                    <div class="key" style="background:#e5b800;color:#222">JS</div>
+                    <div class="key" style="background:#777bb3">PHP</div>
+                    <div class="key" style="background:#ff2d20">Laravel</div>
+                    <div class="key" style="background:#1d2629">GIT</div>
+                    <div class="key" style="background:#02569b">Flutter</div>
+                    <div class="key" style="background:#a259ff">Figma</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projek" class="rv">
+            <div class="sec-head">
+                <span class="sec-tag">Selected Work</span>
+                <h2>Projects <em>I've built</em></h2>
+            </div>
+
+            <div class="proj-grid" id="projGrid" data-step="3">
+                <!-- 1 -->
+                <article class="pj">
+                    <div class="th" style="background:#e8f0ff">
+                        <img src="https://hanaarf.vercel.app/assets/project/deepmind.svg" alt="DeepMind Project Preview"
+                            loading="lazy">
+                    </div>
+                    <div class="pj-body">
+                        <span class="pj-cat">Web &amp; Mobile</span>
+                        <h3>DeepMind</h3>
+                        <p>A web and mobile platform built with Laravel for
+                            Schedule counseling sessions with BK teachers</p>
+                        <div class="pj-tags"><span>Laravel</span><span>Flutter</span><span>MYSQL</span></div>
+                    </div>
+                </article>
+
+                <!-- 2 -->
+                <article class="pj">
+                    <div class="th" style="background:#fff0e5">
+                        <img src="https://hanaarf.vercel.app/assets/project/dailog.svg" alt="Dailog Project Preview"
+                            loading="lazy">
+                    </div>
+                    <div class="pj-body">
+                        <span class="pj-cat">Web Application</span>
+                        <h3>Dailog</h3>
+                        <p>A blogging platform built with Laravel, with features for creating, editing, and managing
+                            blog posts
+                        </p>
+                        <div class="pj-tags"><span>Laravel</span><span>JavaScript</span></div>
+                    </div>
+                </article>
+
+                <!-- 3 -->
+                <article class="pj">
+                    <div class="th" style="background:#e6f9ed">
+                        <img src="https://hanaarf.vercel.app/assets/project/food.svg" alt="Food App Project Preview"
+                            loading="lazy">
+                    </div>
+                    <div class="pj-body">
+                        <span class="pj-cat">Mobile</span>
+                        <h3>Food Ordering Platform</h3>
+                        <p>A sleek and modern UI designed for a food ordering app using Flutter. The app focuses on</p>
+                        <div class="pj-tags"><span>flutter</span></div>
+                    </div>
+                </article>
+
+                <!-- 4 -->
+                <article class="pj pj-hidden">
+                    <div class="th" style="background:#e6f2ff">
+                        <img src="https://hanaarf.vercel.app/assets/project/ikea.svg" alt="IKEA Redesign Preview"
+                            loading="lazy">
+                    </div>
+                    <div class="pj-body">
+                        <span class="pj-cat">Mobile</span>
+                        <h3>IKEA Catalog Concept</h3>
+                        <p>Modern furniture catalog interface focused on product discovery, visual hierarchy, and clean
+                            cards.</p>
+                        <div class="pj-tags"><span>flutter</span></div>
+                    </div>
+                </article>
+
+                <!-- 5 -->
+                <article class="pj pj-hidden">
+                    <div class="th" style="background:#ffe8f4">
+                        <img src="https://hanaarf.vercel.app/assets/project/shooting.svg" alt="Shooting Game Preview"
+                            loading="lazy">
+                    </div>
+                    <div class="pj-body">
+                        <span class="pj-cat">Interactive Game</span>
+                        <h3>Shooting Star</h3>
+                        <p>Browser-based shooting game featuring interactive controls, score tracking, and smooth
+                            animations.</p>
+                        <div class="pj-tags"><span>JavaScript</span><span>Canvas</span><span>HTML5</span></div>
+                    </div>
+                </article>
+
+                <!-- 6 -->
+                <article class="pj pj-hidden">
+                    <div class="th" style="background:#f1e8ff">
+                        <img src="https://hanaarf.vercel.app/assets/project/ticketing.svg"
+                            alt="Ticketing System Preview" loading="lazy">
+                    </div>
+                    <div class="pj-body">
+                        <span class="pj-cat">Web System</span>
+                        <h3>Ticketing System</h3>
+                        <p>Event and support ticket management interface with streamlined booking and status tracking.
+                        </p>
+                        <div class="pj-tags"><span>Laravel</span><span>MySQL</span></div>
+                    </div>
+                </article>
+
+                <!-- 7 -->
+                <article class="pj pj-hidden">
+                    <div class="th" style="background:#fff6d6">
+                        <img src="https://hanaarf.vercel.app/assets/project/pixsphere.svg"
+                            alt="PixSphere Project Preview" loading="lazy">
+                    </div>
+                    <div class="pj-body">
+                        <span class="pj-cat">Creative Platform</span>
+                        <h3>PixSphere</h3>
+                        <p>Visual gallery and digital creation concept crafted with vibrant accents and responsive
+                            grids.</p>
+                        <div class="pj-tags"><span>Laravel</span><span>CSS</span><span>JavaScript</span></div>
+                    </div>
+                </article>
+
+                <!-- 8 -->
+                <article class="pj pj-hidden">
+                    <div class="th" style="background:#e8f6ff">
+                        <img src="https://hanaarf.vercel.app/assets/project/repo.svg" alt="Repository Explorer Preview"
+                            loading="lazy">
+                    </div>
+                    <div class="pj-body">
+                        <span class="pj-cat">Developer Tool</span>
+                        <h3>Repository Explorer</h3>
+                        <p>Code repository overview layout for browsing project modules, branches, and documentation
+                            cleanly.</p>
+                        <div class="pj-tags"><span>Web App</span><span>JavaScript</span><span>PHP</span></div>
+                    </div>
+                </article>
+
+                <!-- 9 -->
+                <article class="pj pj-hidden">
+                    <div class="th" style="background:#e4f7ec">
+                        <img src="https://hanaarf.vercel.app/assets/project/sarpras.svg" alt="Sarpras System Preview"
+                            loading="lazy">
+                    </div>
+                    <div class="pj-body">
+                        <span class="pj-cat">Information System</span>
+                        <h3>Sarpras Management</h3>
+                        <p>School/campus infrastructure and inventory management system for tracking facilities and
+                            requests.</p>
+                        <div class="pj-tags"><span>Flutter</span><span>MySQL</span></div>
+                    </div>
+                </article>
+
+                <!-- 10 -->
+                <article class="pj pj-hidden">
+                    <div class="th" style="background:#fde8f7">
+                        <img src="https://hanaarf.vercel.app/assets/project/pp.svg" alt="Putar Pintar Project Preview"
+                            loading="lazy">
+                    </div>
+                    <div class="pj-body">
+                        <span class="pj-cat">Web Application</span>
+                        <h3>Putar Pintar</h3>
+                        <p>Interactive learning and quiz web application with structured user authentication and clean
+                            UI.</p>
+                        <div class="pj-tags"><span>Laravel</span><span>Flutter</span><span>MySQL</span></div>
+                    </div>
+                </article>
+
+                <!-- 11 -->
+                <article class="pj pj-hidden">
+                    <div class="th" style="background:#fff0e6">
+                        <img src="https://hanaarf.vercel.app/assets/project/kitkat.svg" alt="KitKat Campaign Preview"
+                            loading="lazy">
+                    </div>
+                    <div class="pj-body">
+                        <span class="pj-cat">Landing Page</span>
+                        <h3>KitKat Landing Concept</h3>
+                        <p>Playful promotional landing page design with bold typography and engaging product sections.
+                        </p>
+                        <div class="pj-tags"><span>HTML</span><span>CSS</span><span>Animation</span></div>
+                    </div>
+                </article>
+
+                <!-- 12 -->
+                <article class="pj pj-hidden">
+                    <div class="th" style="background:#eef0ff">
+                        <img src="https://hanaarf.vercel.app/assets/project/violation.svg"
+                            alt="Violation Tracker Preview" loading="lazy">
+                    </div>
+                    <div class="pj-body">
+                        <span class="pj-cat">Monitoring System</span>
+                        <h3>Violation &amp; Discipline Log</h3>
+                        <p>Record and monitoring system for logging student/user violations with organized reports.</p>
+                        <div class="pj-tags"><span>Laravel</span><span>MySQL</span><span>Dashboard</span></div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="proj-more-wrap">
+                <a href="#projek" class="proj-toggle-text" id="toggleProjects" role="button" aria-expanded="false">Show
+                    More</a>
+            </div>
+        </section>
+
+
+        <!-- Experience & Education -->
+        <section class="rv cols">
+            <div>
+                <span class="sec-tag">Journey</span>
+                <h2>Experience</h2>
+                <ul class="tl" style="margin-top:30px">
+                    <li><small>2026 — Present</small><strong>IT Mentor &amp; Teaching
+                            Assistant</strong><small>Politeknik IDN · Teaching Web Development (HTML, CSS, JS, PHP,
+                            Laravel)</small></li>
+                    <li><small>Oct 2025 — Apr 2026</small><strong>Mobile Programmer Intern</strong><small>PT Light Code
+                            Digital · Flutter app development &amp; UI/UX</small></li>
+                    <li><small>2024 — 2025</small><strong>Vice President of Student Council
+                            (BEM)</strong><small>Politeknik
+                            IDN · Coordinating student programs &amp; events</small></li>
+                </ul>
+            </div>
+            <div>
+                <span class="sec-tag">Education</span>
+                <h2>Education</h2>
+                <ul class="tl" style="margin-top:30px">
+                    <li><small>2024 — Present</small><strong>Politeknik IDN Bogor</strong><small>Applied Bachelor in
+                            Software Engineering (TRPL)</small></li>
+                    <li><small>Previously</small><strong>SMK Taruna Bhakti</strong><small>Software
+                            Engineering</small></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="kontak" class="rv">
+            <div class="sec-head" style="text-align:center;margin-bottom:36px">
+                <span class="sec-tag">Contact</span>
+                <h2>Have a project <em>in mind?</em></h2>
+                <p style="color:var(--mute);max-width:48ch;margin:12px auto 0">Tell me about the website, app, or
+                    collaboration you're planning. I'd love to help bring it to life from concept to launch.</p>
+            </div>
+
+            <div class="contact-cards">
+                <a class="c-card" href="mailto:hnnaarf@gmail.com">
+                    <div class="c-icon" style="background:#4b3fd6" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                            <polyline points="3 7 12 13 21 7"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Email</h3>
+                    <span class="c-sub">Send me an email</span>
+                    <span class="c-val">hnnaarf@gmail.com</span>
+                </a>
+
+                <a class="c-card" href="https://instagram.com/rfhnx_" target="_blank" rel="noopener">
+                    <div class="c-icon" style="background:#e87a52" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                            <circle cx="12" cy="12" r="4"></circle>
+                            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+                        </svg>
+                    </div>
+                    <h3>Instagram</h3>
+                    <span class="c-sub">Follow my journey</span>
+                    <span class="c-val">@rfhnx_</span>
+                </a>
+
+                <a class="c-card" href="https://linkedin.com/in/hanaarf" target="_blank" rel="noopener">
+                    <div class="c-icon" style="background:#1c66b8" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                            <rect x="2" y="9" width="4" height="12"></rect>
+                            <circle cx="4" cy="4" r="2"></circle>
+                        </svg>
+                    </div>
+                    <h3>LinkedIn</h3>
+                    <span class="c-sub">Professional profile</span>
+                    <span class="c-val">hanaarf</span>
+                </a>
+
+                <a class="c-card" href="https://github.com/hanaarf" target="_blank" rel="noopener">
+                    <div class="c-icon" style="background:linear-gradient(135deg,#1d1b22,#2fae5f)" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3>GitHub</h3>
+                    <span class="c-sub">Explore my code</span>
+                    <span class="c-val">@hanaarf</span>
+                </a>
+            </div>
+
+            <div class="wa-cta">
+                <p>Or directly message me via WhatsApp</p>
+                <a class="wa-btn" href="https://wa.me/6281234567890" target="_blank" rel="noopener">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true">
+                        <path
+                            d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
+                        </path>
+                    </svg>
+                    <span>Start Conversation</span>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>© 2026 Hana Aulia Arif </footer>
+
+    <!-- Floating Status -->
+    <div class="avail">
+        <div class="d"></div>
+        <span>I'm available for freelance</span>
+        <a href="#kontak">Hire Hana</a>
+    </div>
+
+    <!-- Custom Pen Cursors -->
+    <div class="cur me" id="me">
+        <svg width="26" height="26" viewBox="0 0 24 24">
+            <path d="M3 21l3-9 9-9a2.1 2.1 0 013 3l-9 9z" fill="#fff" stroke="#e23fa8" stroke-width="2"
+                stroke-linejoin="round" /></svg>
+        <b style="background:#e23fa8">Hana</b>
+    </div>
+    <div class="cur" id="bot">
+        <svg width="24" height="24" viewBox="0 0 24 24">
+            <path d="M3 2l7 19 3-8 8-3z" fill="#3a7cf0" stroke="#fff" stroke-width="1.5" stroke-linejoin="round" />
+        </svg>
+        <b style="background:#3a7cf0">malfoyies</b>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
